@@ -49,6 +49,7 @@ return {
       "taplo",
       "vtsls",
       "vue-language-server",
+      "xmlformatter",
       "yaml-language-server",
       "yamllint",
     },
