@@ -45,6 +45,7 @@ return {
       typescript = { "prettierd" },
       typescriptreact = { "prettierd" },
       vue = { "prettierd" },
+      xml = { "xmlformatter" },
       yaml = { "prettierd" },
       zsh = { "shfmt" },
     },
@@ -87,6 +88,9 @@ return {
           -- selene: allow(undefined_variable) LazyVim is provided by the lazyvim plugin.
           return LazyVim.root()
         end,
+      },
+      xmlformatter = {
+        prepend_args = { "--indent", "4" },
       },
     },
   },
